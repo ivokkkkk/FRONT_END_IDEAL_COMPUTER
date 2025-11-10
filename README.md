@@ -1,73 +1,62 @@
-# React + TypeScript + Vite
+﻿# 🖥️ Ideal Computer - Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sistema de montagem e recomendação de PCs personalizado.
 
-Currently, two official plugins are available:
+## 🚀 Tecnologias
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React 18 + TypeScript
+- Vite
+- React Router DOM v6
+- Axios
+- CSS Modules
 
-## React Compiler
+## 📦 Instalação
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+\\\ash
+git clone https://github.com/ivokkkkk/FRONT_END_IDEAL_COMPUTER.git
+cd FRONT_END_IDEAL_COMPUTER
+npm install
+\\\
 
-## Expanding the ESLint configuration
+## ⚙️ Executar
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+\\\ash
+npm run dev
+\\\
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Acesse: http://localhost:5173
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🔐 Usuário padrão
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **Email:** admin@gmail.com
+- **Senha:** admin123
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📂 Estrutura
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+\\\
+src/
+├── components/      # Componentes reutilizáveis
+├── contexts/        # Contexts (Auth, Recommendation, Theme)
+├── pages/           # Páginas principais
+├── services/        # Integração com API
+└── styles/          # CSS global
+\\\
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🎯 Funcionalidades
+
+- ✅ Autenticação JWT
+- ✅ Gerenciamento de usuários (admin)
+- ✅ Questionário de montagem
+- ✅ Sistema de recomendação
+- ✅ Proteção de rotas
+- ✅ Dark/Light mode
+
+## 🔗 Backend
+
+Requer backend rodando em: \http://localhost:8080\
+
+Endpoints necessários:
+- POST /api/auth/login
+- POST /api/auth/register
+- GET /api/usuarios
+- POST /api/recommendations/generate
